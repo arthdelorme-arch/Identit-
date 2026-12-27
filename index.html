@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Maquette interactive d’un portefeuille de cartes numériques.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Identité">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Identité numérique</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar" aria-label="Navigation principale">
+      <button class="icon-button" type="button" data-panel="documents" aria-label="Documents"><img class="header-icon document-icon" src="./assets/document.svg" alt=""></button>
+      <button class="icon-button notification-button" type="button" data-panel="notifications" aria-label="Notifications"><img class="header-icon bell-icon" src="./assets/notifications.svg" alt=""><span class="notification-dot" aria-hidden="true"></span></button>
+      <button class="icon-button" type="button" data-panel="profil" aria-label="Profil"><img class="header-icon profile-icon" src="./assets/profil.svg" alt=""></button>
+    </header>
+    <div id="refresh-reveal" class="refresh-reveal" aria-hidden="true"><div class="refresh-spinner"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span></div></div>
+    <button id="refresh-keyboard" class="refresh-keyboard" type="button">Actualiser la page</button>
+    <p id="refresh-status" class="sr-only" role="status" aria-live="polite"></p>
+    <section aria-labelledby="identity-title" class="identity-section">
+      <h1 id="identity-title">Identité numérique</h1>
+      <img class="identity-card" src="./assets/carte-identite.png" alt="Carte d’identité numérique : aperçu non disponible">
+    </section>
+    <section aria-labelledby="cards-title" class="cards-section">
+      <h2 id="cards-title">Cartes numériques</h2>
+      <div id="saved-cards" class="saved-cards" aria-live="polite"></div>
+      <button id="add-card" class="add-card" type="button">
+        <span>AJOUTER UNE NOUVELLE CARTE</span>
+        <span class="plus-box" aria-hidden="true"><span></span></span>
+      </button>
+      <input id="card-file" type="file" accept="image/*" hidden>
+      <p class="sr-only" id="card-status" role="status"></p>
+    </section>
+  </main>
+  <button class="scan-button" id="scan-button" type="button" aria-label="Scanner un code QR"><img src="./assets/scanner.svg" alt=""></button>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="modal-head"><h2 id="modal-title"></h2><button id="close-modal" class="close-button" type="button" aria-label="Fermer">×</button></div>
+    <div id="modal-content"></div>
+  </dialog>
+  <script src="./script.js" defer></script>
+</body>
+</html>

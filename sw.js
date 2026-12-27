@@ -1,0 +1,23 @@
+const CACHE = 'identite-maquette-v7';
+const ASSETS = [
+  './', './index.html', './style.css', './script.js', './manifest.json',
+  './assets/Marianne-Regular.otf', './assets/Marianne-Bold.otf', './assets/carte-identite.png',
+  './assets/document.svg', './assets/notifications.svg', './assets/profil.svg', './assets/scanner.svg',
+  './assets/cadre-pointilles.svg', './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png'
+];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('identite-maquette-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+  if (request.mode === 'navigate') {
+    event.respondWith(fetch(request).catch(() => caches.match('./index.html')));
+    return;
+  }
+  event.respondWith(caches.match(request).then(cached => cached || fetch(request)));
+});
