@@ -1,0 +1,10 @@
+/* Mise en page proportionnelle à la page de maintenance InDesign (402 × 874 pt). */
+.maintenance-page{min-height:100vh;background:#fff;color:#161616}
+.maintenance-shell{width:min(100%,402px);min-height:100vh;margin:0 auto;padding:19.58cqw 4.23cqw 12cqw;container-type:inline-size}
+.maintenance-back{display:inline-flex;align-items:center;gap:3.04cqw;color:#000091;text-decoration:none;font-size:4.4cqw;line-height:1.35}
+.maintenance-back svg{width:2.99cqw;height:5.98cqw;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.maintenance-back:focus-visible{outline:3px solid #6a6af4;outline-offset:5px;border-radius:2px}
+.maintenance-illustration{display:block;width:28.07cqw;height:23.91cqw;margin:20.15cqw auto 13.2cqw;overflow:visible}
+.maintenance-message h1{margin:0;color:#161616;font-size:6.37cqw;line-height:1.217;letter-spacing:0;font-weight:700}
+.maintenance-message p{margin:5.98cqw 0 0;color:#666;font-size:4.24cqw;line-height:1.54;font-weight:400;overflow-wrap:anywhere}
+@supports not (width:1cqw){.maintenance-shell{padding:78.7px 17px 48px}.maintenance-back{gap:11.2px;font-size:16.2px}.maintenance-back svg{width:11px;height:22px}.maintenance-illustration{width:103.3px;height:88.2px;margin:77.2px auto 48.6px}.maintenance-message h1{font-size:23.45px;line-height:1.217}.maintenance-message p{margin-top:22px;font-size:15.6px}}

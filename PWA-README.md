@@ -29,3 +29,6 @@ Les fichiers Marianne sont inclus pour reproduire la maquette. Leur utilisation 
 Créer un dépôt dédié. Importer à sa racine tous les fichiers de ce dossier, puis dans **Settings → Pages**, choisir **Deploy from a branch**, la branche `main` et le dossier `/ (root)`. L’adresse sera de la forme `https://UTILISATEUR.github.io/NOM-DU-DEPOT/`. Ouvrir cette adresse sur iPhone dans Safari et l’ajouter à l’écran d’accueil.
 
 Un site GitHub Pages ordinaire est public, même si certains abonnements permettent de le publier depuis un dépôt privé. Tous les fichiers du site sont accessibles aux visiteurs : ne pas inclure de documents personnels dans le dépôt. Les images ajoutées après installation sont enregistrées localement par cette version ; la maquette ne fournit pas de protection adaptée aux documents sensibles. Vérifier également les droits d’utilisation des éléments graphiques et de la police avant publication.
+
+
+La carte « Aperçu non disponible » ouvre maintenant un écran de maintenance hors ligne, avec un lien Retour vers l’accueil.
