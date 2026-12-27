@@ -1,9 +1,9 @@
-const CACHE = 'identite-maquette-v8';
+const CACHE = 'identite-maquette-v9';
 const ASSETS = [
-  './', './index.html', './style.css', './script.js', './manifest.json',
+  './', './index.html', './style.css', './script.js', './manifest.json', './manifest.json?v=9',
   './assets/Marianne-Regular.otf', './assets/Marianne-Bold.otf', './assets/carte-identite.png',
   './assets/document.svg', './assets/notifications.svg', './assets/profil.svg', './assets/scanner.svg',
-  './assets/cadre-pointilles.svg', './assets/icon-192.png', './assets/icon-512.png', './assets/icon-maskable-512.png', './assets/apple-touch-icon.png'
+  './assets/cadre-pointilles.svg', './assets/icon-192-v2.png', './assets/icon-512-v2.png', './assets/icon-maskable-512-v2.png', './assets/apple-touch-icon-v2.png'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));

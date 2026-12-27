@@ -18,7 +18,7 @@ Ouvrir http://localhost:8000/ dans un navigateur. Laisser le serveur ouvert. Une
 
 Publier **l’ensemble du dossier** sur un hébergement HTTPS, ouvrir son URL dans Safari, puis utiliser Partager → Sur l’écran d’accueil. Ouvrir l’app depuis l’écran d’accueil une première fois avec une connexion, attendre le chargement complet, puis essayer en mode avion. Le cache et les images stockées peuvent être supprimés par iOS ; conservez les originaux ailleurs. Le serveur local en `127.0.0.1` n’est accessible que depuis l’ordinateur et ne suffit pas pour l’iPhone.
 
-Pour modifier les fichiers après une mise en ligne, changer la version `identite-maquette-v8` dans `sw.js` afin d’actualiser le cache.
+Pour modifier les fichiers après une mise en ligne, changer la version `identite-maquette-v9` dans `sw.js` afin d’actualiser le cache.
 
 ## Police
 
