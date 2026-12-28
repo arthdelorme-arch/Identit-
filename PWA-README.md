@@ -32,3 +32,6 @@ Un site GitHub Pages ordinaire est public, même si certains abonnements permett
 
 
 La carte « Aperçu non disponible » ouvre maintenant un écran de maintenance hors ligne, avec un lien Retour vers l’accueil.
+
+
+La carte d’identité affichée sur l’accueil est exportée depuis la maquette InDesign.
