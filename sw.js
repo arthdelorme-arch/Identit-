@@ -1,7 +1,7 @@
-const CACHE = 'identite-maquette-v13';
+const CACHE = 'identite-maquette-v14';
 const ASSETS = [
-  './', './index.html', './maintenance.html', './style.css', './maintenance.css', './script.js', './manifest.json', './manifest.json?v=13',
-  './assets/Marianne-Regular.otf', './assets/Marianne-Bold.otf', './assets/carte-identite.png', './assets/carte-identite.png?v=13',
+  './', './index.html', './maintenance.html', './style.css', './maintenance.css', './script.js', './manifest.json', './manifest.json?v=14',
+  './assets/Marianne-Regular.otf', './assets/Marianne-Bold.otf', './assets/carte-identite.png', './assets/carte-identite.png?v=14',
   './assets/document.svg', './assets/notifications.svg', './assets/profil.svg', './assets/scanner.svg',
   './assets/cadre-pointilles.svg', './assets/icon-192-v2.png', './assets/icon-512-v2.png', './assets/icon-maskable-512-v2.png', './assets/apple-touch-icon-v2.png'
 ];
